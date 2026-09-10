@@ -1,0 +1,6 @@
+{
+  "name": "Color Switch",
+  "description": "經典霓虹色彩切換（Color Switch）街機遊戲，具備重力跳躍物理、旋轉色彩障礙物判定、換色球、計分星星、粒子爆炸特效及 Web Audio 音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
