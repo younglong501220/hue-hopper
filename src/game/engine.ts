@@ -173,7 +173,7 @@ export class GameEngine {
     // Star inside the obstacle
     this.stars.push(new Star(CANVAS_WIDTH / 2, y));
 
-    // Color switcher between obstacles
+    // Color changer between obstacles
     this.switchers.push(new ColorSwitcher(CANVAS_WIDTH / 2, y - SPACING_BETWEEN_OBSTACLES / 2));
   }
 
@@ -316,7 +316,7 @@ export class GameEngine {
         }
       }
 
-      // Check color switcher
+      // Check color changer
       for (const sw of this.switchers) {
         sw.update();
         if (this.hasStartedJump && sw.checkCollision(this.player)) {

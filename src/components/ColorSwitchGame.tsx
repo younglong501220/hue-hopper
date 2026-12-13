@@ -227,7 +227,7 @@ export const ColorSwitchGame: React.FC = () => {
                 <span className="text-[#00f0ff] drop-shadow-[0_0_12px_#00f0ff]">SWITCH</span>
               </div>
               <p className="text-sm font-semibold tracking-widest text-[#ffe600] uppercase mb-8">
-                色彩大作戰
+                彩環躍動
               </p>
 
               {/* Pulsing Play Orb */}

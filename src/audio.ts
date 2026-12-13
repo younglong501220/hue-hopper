@@ -1,4 +1,4 @@
-// Web Audio API Sound System for Color Switch
+// Web Audio API Sound System for Hue Hopper
 export class SoundFX {
   private ctx: AudioContext | null = null;
   public enabled: boolean = true;
